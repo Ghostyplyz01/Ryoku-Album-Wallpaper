@@ -26,7 +26,10 @@ A lightweight Linux utility that automatically changes your desktop wallpaper to
 
 ### Installation
 
-See the installation instructions below.
+git clone https://github.com/Ghostyplyz01/Ryoku-Album-Wallpaper.git
+cd Ryoku-Album-Wallpaper
+chmod +x install.sh
+./install.sh
 
 ### License
 
