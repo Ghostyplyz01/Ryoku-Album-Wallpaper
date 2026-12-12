@@ -1,0 +1,12 @@
+[Unit]
+Description=Ryoku Album Wallpaper (MPRIS)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/ryoku-album-wallpaper
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
